@@ -15,15 +15,18 @@
 ## skills  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
-  <img src="https://skillicons.dev/icons?i=terraform" height="40" alt="Terraform" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=python,cs,js,html,css,terraform&perline=6" height="40" alt="Python, C#, JavaScript, HTML, CSS, Terraform" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,linux&perline=5" height="40" alt="AWS, Azure, Docker, Git, Linux" />
 </p>
 
 ## links  
 
 <p align="center">
+  <a href="https://qbaman.xyz" target="blank">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/qbaman/" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
